@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfolio — Your Name</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner">
+      <h1 class="brand">Your Name</h1>
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#interests">Interests</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="inner">
+        <h2 class="title">Hi — I'm Your Name</h2>
+        <p class="subtitle">A student / developer interested in web apps, cloud, and data visualization.</p>
+        <div class="cta">
+          <a class="btn" href="#projects">View Projects</a>
+          <a class="btn ghost" href="#contact">Get in touch</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="card-section">
+      <div class="inner">
+        <h3>About</h3>
+        <p>Concise summary about yourself. Mention your current program, skills, and what you're learning.</p>
+      </div>
+    </section>
+
+    <section id="education" class="card-section">
+      <div class="inner">
+        <h3>Education</h3>
+        <div class="education-list">
+          <article class="education-item">
+            <h4>Degree / Program</h4>
+            <p class="meta">University Name • 2022 — Present</p>
+            <p>Relevant coursework: Algorithms, Web Development, Cloud Computing.</p>
+          </article>
+          <article class="education-item">
+            <h4>High School Diploma</h4>
+            <p class="meta">School Name • 2018 — 2022</p>
+            <p>Highlights: Robotics club, programming competitions.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="interests" class="card-section">
+      <div class="inner">
+        <h3>Interests</h3>
+        <div class="interests">
+          <span class="chip">Web Development</span>
+          <span class="chip">Cloud & DevOps</span>
+          <span class="chip">Data Visualization</span>
+          <span class="chip">Machine Learning</span>
+          <span class="chip">Open Source</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="calculator" class="card-section">
+      <div class="inner">
+        <h3>Calculator</h3>
+        <div class="calculator" role="application" aria-label="Simple calculator">
+          <div id="calcDisplay" class="calc-display" aria-live="polite">0</div>
+          <div class="calc-buttons">
+            <button class="calc-btn" data-action="clear">C</button>
+            <button class="calc-btn" data-key="/">/</button>
+            <button class="calc-btn" data-key="*">*</button>
+            <button class="calc-btn" data-key="-">-</button>
+
+            <button class="calc-btn" data-key="7">7</button>
+            <button class="calc-btn" data-key="8">8</button>
+            <button class="calc-btn" data-key="9">9</button>
+            <button class="calc-btn" data-key="+">+</button>
+
+            <button class="calc-btn" data-key="4">4</button>
+            <button class="calc-btn" data-key="5">5</button>
+            <button class="calc-btn" data-key="6">6</button>
+            <button class="calc-btn" data-key=".">.</button>
+
+            <button class="calc-btn" data-key="1">1</button>
+            <button class="calc-btn" data-key="2">2</button>
+            <button class="calc-btn" data-key="3">3</button>
+            <button class="calc-btn equals" data-action="equals">=</button>
+
+            <button class="calc-btn zero" data-key="0">0</button>
+          </div>
+          <p class="meta" style="margin-top:12px;color:var(--muted)">A simple calculator embedded in the portfolio.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="card-section">
+      <div class="inner">
+        <h3>Projects</h3>
+        <div class="projects-controls">
+          <div class="filters">
+            <button data-filter="all" class="filter active">All</button>
+            <button data-filter="web" class="filter">Web</button>
+            <button data-filter="data" class="filter">Data</button>
+            <button data-filter="cloud" class="filter">Cloud</button>
+          </div>
+          <input id="search" placeholder="Search projects..." />
+        </div>
+
+        <div id="projectsGrid" class="projects-grid" aria-live="polite">
+          <!-- Projects rendered by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="card-section">
+      <div class="inner">
+        <h3>Contact</h3>
+        <p>Email: <a href="mailto:you@example.com">you@example.com</a></p>
+        <p>LinkedIn / GitHub: add links.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="inner">© <span id="year"></span> Your Name — Built with HTML, CSS & JavaScript</div>
+  </footer>
+
+  <div id="modal" class="modal" aria-hidden="true">
+    <div class="modal-content">
+      <button id="modalClose" class="modal-close">×</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
