@@ -1,0 +1,17 @@
+body{
+   background-color: aqua;
+    height: 100vh;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+   gap: 10px;
+
+
+
+    
+}
+.home{
+    
+    font-size: 60px;
+}
