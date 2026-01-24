@@ -1,11 +1,85 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Number Sum Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
+
 <body>
-    
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-calculator"></i> Number Sum Calculator</h1>
+            <p class="subtitle">Add two numbers and see the result instantly!</p>
+        </header>
+
+        <main>
+            <div class="calculator-card">
+                <div class="input-section">
+                    <div class="input-group">
+                        <label for="num1"><i class="fas fa-hashtag"></i> First Number</label>
+                        <input type="number" id="num1" placeholder="Enter a number" step="any" value="15">
+                    </div>
+
+                    <div class="plus-sign">
+                        <i class="fas fa-plus"></i>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="num2"><i class="fas fa-hashtag"></i> Second Number</label>
+                        <input type="number" id="num2" placeholder="Enter a number" step="any" value="25">
+                    </div>
+                </div>
+
+                <div class="equals-sign">
+                    <i class="fas fa-equals"></i>
+                </div>
+
+                <div class="result-section">
+                    <div class="result-box">
+                        <label><i class="fas fa-square-root-alt"></i> Result</label>
+                        <div id="result" class="result-display">40</div>
+                    </div>
+                </div>
+
+                <div class="action-buttons">
+                    <button id="calculateBtn" class="btn calculate-btn">
+                        <i class="fas fa-calculator"></i> Calculate Sum
+                    </button>
+                    <button id="resetBtn" class="btn reset-btn">
+                        <i class="fas fa-redo"></i> Reset
+                    </button>
+                </div>
+
+                <div class="calculation-display">
+                    <h3><i class="fas fa-history"></i> Calculation History</h3>
+                    <div id="history" class="history-list">
+                        <div class="history-item">15 + 25 = 40</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="instructions">
+                <h3><i class="fas fa-info-circle"></i> How to use:</h3>
+                <ul>
+                    <li>Enter any two numbers in the input fields</li>
+                    <li>The sum will be calculated automatically as you type</li>
+                    <li>You can also click "Calculate Sum" to compute manually</li>
+                    <li>Use "Reset" to clear all fields and history</li>
+                    <li>You can use decimals and negative numbers too!</li>
+                </ul>
+            </div>
+        </main>
+
+        <footer>
+            <p>Made with <i class="fas fa-heart" style="color: #e74c3c;"></i> using HTML, CSS & JavaScript</p>
+        </footer>
+    </div>
+
+    <script src="aws.js"></script>
 </body>
+
 </html>
