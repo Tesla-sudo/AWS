@@ -1,0 +1,1 @@
+console.log("Singapore by 2030")
